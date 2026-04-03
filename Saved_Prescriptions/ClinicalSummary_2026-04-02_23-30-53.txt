@@ -1,0 +1,23 @@
+MEDINARRATE CLINICAL SUMMARY
+============================
+
+RAW TRANSCRIPTION:
+"M Surendra I am suffering with stomach pain"
+
+SOAP NOTES
+-----------------
+SUBJECTIVE:
+M Surendra I am suffering with stomach pain
+
+OBJECTIVE:
+No objective vital measurements or physical exam findings explicitly recorded in the transcription.
+
+ASSESSMENT:
+Patient presenting with acute pain/headache. Suspected simple primary headache or stress-induced.
+
+PLAN:
+Recommend symptomatic relief, adequate hydration, and rest. Return to clinic if condition deteriorates.
+
+CLINICAL INSIGHTS
+-----------------
+- Pain management is a primary focus for this patient interaction.

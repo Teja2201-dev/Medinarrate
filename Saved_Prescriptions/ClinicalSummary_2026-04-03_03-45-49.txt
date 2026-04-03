@@ -1,0 +1,23 @@
+MEDINARRATE CLINICAL SUMMARY
+============================
+
+RAW TRANSCRIPTION:
+"my name is navaneshwar Reddy I have piles I want $650 tablet once it"
+
+SOAP NOTES
+-----------------
+SUBJECTIVE:
+my name is navaneshwar Reddy I have piles I want $650 tablet once it
+
+OBJECTIVE:
+No objective vital measurements or physical exam findings explicitly recorded in the transcription.
+
+ASSESSMENT:
+Patient presenting with symptoms requiring evaluation.
+
+PLAN:
+Recommend symptomatic relief, adequate hydration, and rest. Return to clinic if condition deteriorates.
+
+CLINICAL INSIGHTS
+-----------------
+- Standard outpatient visit; no critical flags generated.

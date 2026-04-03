@@ -1,0 +1,29 @@
+MEDINARRATE CLINICAL SUMMARY
+============================
+
+RAW TRANSCRIPTION:
+"Patient is a 45-year-old male presenting with a 3-day history of low-grade fever and mild cough. Vital signs are normal. He is currently taking Lisinopril 10mg daily for hypertension. Plan is to prescribe Amoxicillin 500mg three times a day for 7 days and recommend rest and hydration."
+
+SOAP NOTES
+-----------------
+SUBJECTIVE:
+Patient is a 45-year-old male presenting with a 3-day history of low-grade fever and mild cough. Vital signs are normal. He is currently taking Lisinopril 10mg daily for hypertension. Plan is to prescribe Amoxicillin 500mg three times a day for 7 days and recommend rest and hydration.
+
+OBJECTIVE:
+Vitals mentioned in notes. Parameters appear relevant to current presentation.
+
+ASSESSMENT:
+Patient presenting with symptoms highly suggestive of viral upper respiratory infection or secondary bacterial infection.
+
+PLAN:
+Prescribed Lisinopril, Amoxicillin. Advised to take medications consistently. Recommend adequate rest and follow-up if symptoms persist or worsen.
+
+PRESCRIBED MEDICATIONS
+-----------------
+- Lisinopril 10mg (as directed) [prescribed]
+- Amoxicillin 500mg (as directed) [prescribed]
+
+CLINICAL INSIGHTS
+-----------------
+- Patient has a history of or is currently treating hypertension.
+- Multiple medications prescribed (2). Advised patient on potential multi-drug schedule.

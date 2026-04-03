@@ -1,0 +1,23 @@
+MEDINARRATE CLINICAL SUMMARY
+============================
+
+RAW TRANSCRIPTION:
+"navadesar Reddy suffering with"
+
+SOAP NOTES
+-----------------
+SUBJECTIVE:
+navadesar Reddy suffering with
+
+OBJECTIVE:
+No objective vital measurements or physical exam findings explicitly recorded in the transcription.
+
+ASSESSMENT:
+Patient presenting with symptoms requiring evaluation.
+
+PLAN:
+Recommend symptomatic relief, adequate hydration, and rest. Return to clinic if condition deteriorates.
+
+CLINICAL INSIGHTS
+-----------------
+- Standard outpatient visit; no critical flags generated.

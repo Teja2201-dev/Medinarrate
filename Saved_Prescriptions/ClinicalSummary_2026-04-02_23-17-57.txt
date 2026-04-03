@@ -1,0 +1,35 @@
+MEDINARRATE CLINICAL SUMMARY
+============================
+
+RAW TRANSCRIPTION:
+"Patient Name: Anjali Verma
+
+Cap. Amoxicillin 500 mg – three times daily after food for 5 days
+Tab. Ibuprofen 400 mg – twice daily after food for pain"
+
+SOAP NOTES
+-----------------
+SUBJECTIVE:
+Patient Name: Anjali Verma
+
+Cap. Amoxicillin 500 mg – three times daily after food for 5 days
+Tab. Ibuprofen 400 mg – twice daily after food for pain
+
+OBJECTIVE:
+No objective vital measurements or physical exam findings explicitly recorded in the transcription.
+
+ASSESSMENT:
+Patient presenting with acute pain/headache. Suspected simple primary headache or stress-induced.
+
+PLAN:
+Prescribed Amoxicillin, Ibuprofen. Advised to take medications consistently. Recommend adequate rest and follow-up if symptoms persist or worsen.
+
+PRESCRIBED MEDICATIONS
+-----------------
+- Amoxicillin 500 mg (as directed) [prescribed]
+- Ibuprofen 400 mg (as directed) [prescribed]
+
+CLINICAL INSIGHTS
+-----------------
+- Multiple medications prescribed (2). Advised patient on potential multi-drug schedule.
+- Pain management is a primary focus for this patient interaction.

@@ -1,0 +1,31 @@
+MEDINARRATE CLINICAL SUMMARY
+============================
+
+RAW TRANSCRIPTION:
+"Patient Name: Suresh Reddy
+Diagnosis: Gastritis
+
+Tab. Pantoprazole 40 mg – once daily before breakfast for 7 days
+Syrup Antacid (10 ml) – twice daily after meals"
+
+SOAP NOTES
+-----------------
+SUBJECTIVE:
+Patient Name: Suresh Reddy
+Diagnosis: Gastritis
+
+Tab. Pantoprazole 40 mg – once daily before breakfast for 7 days
+Syrup Antacid (10 ml) – twice daily after meals
+
+OBJECTIVE:
+No objective vital measurements or physical exam findings explicitly recorded in the transcription.
+
+ASSESSMENT:
+Patient presenting with symptoms requiring evaluation.
+
+PLAN:
+Recommend symptomatic relief, adequate hydration, and rest. Return to clinic if condition deteriorates.
+
+CLINICAL INSIGHTS
+-----------------
+- Standard outpatient visit; no critical flags generated.
